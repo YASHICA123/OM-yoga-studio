@@ -37,8 +37,8 @@ export default function Footer() {
             <h3 className="font-semibold text-lg mb-6">Quick Links</h3>
             <ul className="space-y-3">
               <li><a href="#home" className="text-white/70 hover:text-white transition-colors">Home</a></li>
-              <li><a href="#about" className="text-white/70 hover:text-white transition-colors">About Us</a></li>
-              <li><a href="#schedule" className="text-white/70 hover:text-white transition-colors">Schedule</a></li>
+              <li><a href="#about-me" className="text-white/70 hover:text-white transition-colors">About Us</a></li>
+              <li><a href="#testimonials" className="text-white/70 hover:text-white transition-colors">Reviews</a></li>
               <li><a href="#contact" className="text-white/70 hover:text-white transition-colors">Contact</a></li>
             </ul>
           </div>
